@@ -40,7 +40,7 @@ nix profile install github:tomsch/opencode-desktop-nix
 - **Open source** AI coding agent
 - **Multiple AI providers** - OpenAI, Anthropic, and more
 - **Terminal & Desktop** - CLI and GUI available
-- **Tauri-based** desktop app for Linux
+- **Electron-based** desktop app for Linux
 
 ## Update Package
 
